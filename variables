@@ -1,0 +1,11 @@
+#include<iostream>
+using namespace std;
+int main(){
+int age=21;
+double height=5.8;
+char grade='A';
+cout<<age<<"\n"<<height<<"\n"<<grade;
+
+
+return 0;
+}
