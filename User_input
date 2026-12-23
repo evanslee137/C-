@@ -1,0 +1,9 @@
+#include<iostream>
+using namespace std;
+int main(){
+string name="Evans Sekut";
+
+cout<<"Hello"<<"\t"<<name<<"\t"<<"Welcome to C++ programming!";
+
+return 0;
+}
