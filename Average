@@ -1,0 +1,10 @@
+#include<iostream>
+using namespace std;
+int main(){
+int sub1,sub2,sub3;
+cout<<"sub1,sub2,sub3\n";
+cin>>sub1>>sub2>>sub3;
+int average=(sub1+sub2+sub3)/3;
+cout<<"Average="<<average;
+return 0;
+}
