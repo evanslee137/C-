@@ -1,0 +1,14 @@
+#include<iostream>
+using namespace std;
+int main(){
+int peopleInRoom=0;
+peopleInRoom++;
+cout<<peopleInRoom<<endl;
+peopleInRoom++;
+cout<<peopleInRoom<<endl;
+peopleInRoom++;
+cout<<peopleInRoom<<endl;
+peopleInRoom--;
+cout<<peopleInRoom;
+return 0;
+}
