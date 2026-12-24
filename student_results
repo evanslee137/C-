@@ -1,0 +1,14 @@
+#include<iostream>
+using namespace std;
+int main(){
+string name;
+int regNo,mathsMarks,progMarks,statsMarks;
+cout<<"DETAILS:\n";
+cin>>name>>regNo>>mathsMarks>>progMarks>>statsMarks;
+cout<<name<<"\n"<<regNo<<"\n";
+cout<<"Total Marks="<<mathsMarks+progMarks+statsMarks<<endl;
+cout<<"Average Marks="<<(mathsMarks+progMarks+statsMarks)/3<<endl;
+
+int difference=
+return 0;
+}
