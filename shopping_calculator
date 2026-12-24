@@ -1,0 +1,11 @@
+#include<iostream>
+using namespace std;
+int main(){
+int price,noPurchased;
+cout<<"inputs\n";
+cin>>price>>noPurchased;
+
+cout<<"Total Cost="<<price*noPurchased;
+
+return 0;
+}
