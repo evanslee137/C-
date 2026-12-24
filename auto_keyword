@@ -1,0 +1,15 @@
+#include<iostream>
+#include<iomanip>
+using namespace std;
+int main(){
+auto number=50.00000;
+auto price=500000.4556;
+auto gross=3457883.467382;
+auto name="Evans Sekut";
+auto category='A';
+cout<<fixed<<setprecision(4);
+cout<<number<<"\n"<<price<<"\n"<<gross<<"\n"<<name<<"\n"<<category;
+
+
+return 0;
+}
