@@ -1,0 +1,14 @@
+#include<iostream>
+using namespace std;
+#include<iomanip>
+int main(){
+float number1,number2,number3;
+number1=number2=number3=3.142634271;
+cout<<fixed<<setprecision(3)<<number1<<"\n";
+cout<<fixed<<setprecision(0)<<number2<<"\n";
+cout<<fixed<<setprecision(5)<<number3;
+
+
+
+return 0;
+}
