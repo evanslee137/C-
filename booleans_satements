@@ -1,0 +1,21 @@
+#include<iostream>
+using namespace std;
+int main(){
+int age;
+bool isCategory=true;
+    bool haveTicket=false;
+    bool isWithParent=false;
+    cout<<"Age:";
+    cin>>age;
+    if(age>=18&&isCategory){
+        cout<<"You are Allowed in.\t";
+        if(haveTicket||isWithParent){
+            cout<<"You have cover.\t";
+        }else{
+            cout<<"You have access";
+        }
+    }else{
+        cout<<"Access Denied!\n";
+    }
+return 0;
+}
