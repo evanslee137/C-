@@ -1,0 +1,28 @@
+#include<iostream>
+using namespace std;
+int main() {
+char grade;
+    cout<<"Grade:";
+        cin>>grade;
+    switch (grade){
+
+        case 'A':
+        cout<<"Excellent";
+        break;
+        case 'B':
+        cout<<"VERY Good\n";
+        break;
+        case 'C':
+        cout<<"Good\n";
+        break;
+        case 'D':
+        cout<<"Pass\n";
+        break;
+        case 'E':
+        cout<<"Fail\n";
+        break;
+        default:
+        cout<<"Invalid Grade";
+    }
+    return 0;
+}
