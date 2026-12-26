@@ -1,0 +1,32 @@
+#include<iostream>
+using namespace std;
+int main() {
+int x,y;
+    char oprt;
+    cout<<"Enter two numbers and an perator:\n";
+    cin>>x>>y>>oprt;
+    switch (oprt){
+        case '+':
+        cout<<x+y<<endl;
+        break;
+        case '-':
+        cout<<x-y<<endl;
+        break;
+        case '*':
+        cout<<x*y<<endl;
+        break;
+        case '/':
+            if(y!=0){
+                 cout<<x/y;
+            }else{
+                cout<<"Cannot be devided by zero";
+            }
+       
+        break;
+        default:
+        cout<<"Invalid operator";
+        
+    }
+
+    return 0;
+}
