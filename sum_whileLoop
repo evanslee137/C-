@@ -1,0 +1,15 @@
+#include<iostream>
+using namespace std;
+int main(){
+int i=1,sum=0,n;
+    cout<<"positive integer N:\n";
+    cin>>n;
+    while(i<=n){
+        cout<<i<<endl;
+        sum +=i;
+        i++;
+
+    }
+    cout<<"SUM:"<<sum;
+    return 0;
+}
