@@ -1,0 +1,19 @@
+#include<iostream>
+using namespace std;
+void swapValues(int &x, int &y);
+
+
+int main(){
+    int x=10,y=20;
+swapValues(x,y);
+cout <<x<<endl;
+cout <<y<<endl;
+return 0;
+}
+
+
+void swapValues(int &x, int &y){
+int temp=x;
+x=y;
+y=temp;
+}
