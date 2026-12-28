@@ -1,0 +1,11 @@
+#include<iostream>
+using namespace std;
+void myFunction(string name){
+    cout<<name<<endl;
+}
+int main(){
+myFunction("Evans");
+myFunction("Peris");
+myFunction("Nabulu");
+return 0;
+}
