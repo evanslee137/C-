@@ -1,0 +1,18 @@
+#include<iostream>
+using namespace std;
+void doubleNumber(int x);
+
+int main(){
+    
+int a=20;
+doubleNumber(a);
+cout<<"A is:"<<a<<endl;
+    return 0;
+}
+
+
+
+void doubleNumber(int x){
+cout<<"Dubled No is:"<<x*2<<endl;
+
+}
